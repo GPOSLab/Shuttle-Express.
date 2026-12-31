@@ -1,0 +1,13 @@
+# G13 original route trial corrected assertion
+Run 53020176471, job 164171164371, commit c2f8ff59ed5ceb1ef7bcacee85c400d13c8393ff.
+{"jobs":[{"id":164171164371,"name":"g13","status":"completed","conclusion":"success","run_id":53020176471,"logs_url":null,"steps":[{"name":"Set up job","status":"completed","conclusion":"success","number":1},{"name":"Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683","status":"completed","conclusion":"success","number":2},{"name":"Run original G13 tests","status":"completed","conclusion":"success","number":3},{"name":"Advisory example","status":"completed","conclusion":"success","number":4},{"name":"Evaluate actual prior Actions receipt","status":"completed","conclusion":"success","number":5},{"name":"Isolated original route trial","status":"completed","conclusion":"success","number":6},{"name":"Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683","status":"completed","conclusion":"success","number":12},{"name":"Complete job","status":"completed","conclusion":"success","number":13}]}]}
+2026-12-31T18:50:37.6383732Z Ran 31 tests in 0.001s
+2026-12-31T18:50:37.8149236Z DONOR_MANIFEST 12
+2026-12-31T18:50:37.8287107Z ADVISORY_RESULT Decision(rule='SHOW_ME_THE_RECEIPT', outcome=<Outcome.EVIDENCE_PRESENT: 'EVIDENCE_PRESENT'>, reason='operation actions:53018037453/job:164163999018 tier actual Actions job logs readback local exact receipt copy; presence only, functional success NOT verified', advisory=True)
+2026-12-31T18:50:37.8299124Z SCENARIO positive card result-control register ('APPROVED', '') ('APPROVED', '') result {"status": "EXECUTED_PENDING_FEEDBACK", "events": [["child", "EXECUTED", {"card": "child", "operation": "verify_receipt", "verified": true, "proof": "db91d72b4aa12da9d23018ee5369367389eaf9818cc2fa0456bdb8ffb63e713a", "token": "[redacted]"}]]} calls ['verify', 'advisory']
+2026-12-31T18:50:37.8304151Z SCENARIO unmatched HOLD NO_CARD_MATCHES_NEED calls 0
+2026-12-31T18:50:37.8309696Z SCENARIO no_approval card result-control register ('HOLD', 'OWNER_GATE') ('HOLD', 'OWNER_GATE') result {"status": "HOLD", "events": []} calls []
+2026-12-31T18:50:37.8324272Z SCENARIO hold card result-control register ('APPROVED', '') ('APPROVED', '') result {"status": "HOLD", "events": []} calls []
+2026-12-31T18:50:37.8353716Z SCENARIO bad_receipt card result-control register ('APPROVED', '') ('APPROVED', '') result {"status": "HOLD", "events": [["child", "HOLD", "OPERATION_UNCERTAIN"]]} calls ['verify']
+2026-12-31T18:50:37.8356410Z ROUTE_TRIAL_PASS 5/5; advisory only; no DONE or deployment
+Isolated learning only. No deployment. Original donor unchanged. No DONE claimed.
