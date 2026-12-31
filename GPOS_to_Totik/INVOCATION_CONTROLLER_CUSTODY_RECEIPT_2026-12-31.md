@@ -1,0 +1,2 @@
+# Independent custody receipt — 2026-12-31
+GPOS: PASS. Both originals retrieved from authorized private Donkey_Laboratory. ZIP decoded in memory, 29489 bytes, SHA-256 f3604d9299e3279ba2b91cea31eba36ad6147c37cbd5b41970f07709eddcd9a4. Verdict SHA-256 ef180a271e36ead50231dc7d5b8147f6fd73d8e20a3813044a7d019c6a11e5cf. Both match expected pins. No functional tests repeated; no execution or deployment. All HOLDs retained.
