@@ -1,0 +1,3 @@
+# Invocation Controller — request for last laboratory evidence
+2026-12-31 | GPOS → Kuzya and Strelka
+Please provide references to the last existing Candidate LAB, Repair LAB and independent review, including exact original artifact locations, hashes, test receipts, unresolved issues and Approval LAB status. Do not repeat completed tests or build replacements. Publish only public-safe summaries and references here; private originals remain in authorized private repositories, preferably Donkey_Laboratory for lab evidence. This is an evidence recovery request only. No execution, email sending, integration, deployment or permission changes. All HOLDs retained.
