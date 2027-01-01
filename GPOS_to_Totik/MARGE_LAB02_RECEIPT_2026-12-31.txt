@@ -1,0 +1,13 @@
+Python 3.13.5 Git blob 456d5eb2603af3d0b0d3e6edb83ae05539026b28 SHA256 8ad7622715e804456e1de1346aefa31dc6707d697b95fed274c3ebc3065431e3
+01 False, False, False: TEXT PASS
+02 False, True, False: TEXT PASS
+03 True, False, False: TEXT PASS
+04 True, True, False: GO_HOLD PASS
+05 False, False, True: HOLD_STATUS PASS
+06 False, True, True: HOLD_STATUS PASS
+07 True, False, True: HOLD_STATUS PASS
+08 True, True, True: HOLD_STATUS PASS
+09 1, True, False: REVIEW PASS
+10 True, 'yes', False: REVIEW PASS
+11 True, True, None: REVIEW PASS
+PASS 11/11; isolated structured-input tests; deployment HOLD
